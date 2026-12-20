@@ -1,0 +1,4 @@
+﻿Comparación,"Vector diferencia (P,Am,H,Cg)",Distancia euclidiana,Máximo posible
+A-B,"(-1.0, 0.0, 0.0, 0.0)",1.0,20.0
+A-C,"(-1.0, 0.0, 0.0, -1.0)",1.4142135623730951,20.0
+B-C,"(0.0, 0.0, 0.0, -1.0)",1.0,20.0

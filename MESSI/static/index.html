@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MESSI · Cerebro 3D interactivo del MCC</title>
+  <meta name="description" content="MESSI: entorno cerebral 3D interactivo que muestra los resultados simulados del Modelo de Comparación Cerebral (MCC).">
+  <link rel="stylesheet" href="/static/css/messi.css">
+  <!-- Three.js se incluye en local (static/vendor); pq no se necesita internet -->
+  <script type="importmap">
+    { "imports": { "three": "/static/vendor/three/three.module.min.js" } }
+  </script>
+</head>
+<body>
+<div id="app">
+  <header id="barra">
+    <div class="marca">
+      <h1>MESSI</h1>
+      <p>Complemento del MCC</p>
+    </div>
+    <div class="grupo-modelo" role="radiogroup" aria-label="Modelo del MCC">
+      <span class="etq-grupo">Modelo</span>
+      <button type="button" role="radio" data-modelo="A" aria-checked="true" class="activo">A</button>
+      <button type="button" role="radio" data-modelo="B" aria-checked="false">B</button>
+      <button type="button" role="radio" data-modelo="C" aria-checked="false">C <small>(ref.)</small></button>
+    </div>
+    <div id="estado-camara" class="pastilla apagada" role="status" aria-live="polite">
+      <span class="punto"></span><span id="texto-camara">Cámara desactivada</span>
+    </div>
+  </header>
+
+  <main id="escenario">
+    <div id="lienzo"></div>
+    <div id="etiquetas" aria-hidden="false"></div>
+
+    <nav id="regiones-rapidas" aria-label="Regiones del MCC">
+      <h2>Regiones</h2>
+      <div id="lista-regiones"></div>
+    </nav>
+
+    <div id="leyenda-conexiones" class="leyenda">
+      <h2>Conexiones simuladas</h2>
+      <div class="muestras">
+        <span><i style="height:2px"></i>0.20</span>
+        <span><i style="height:4px"></i>0.40</span>
+        <span><i style="height:6px"></i>0.60</span>
+      </div>
+      <p>Grosor y brillo del tubo ∝ peso <em>w</em> (0–1) de la matriz del modelo. Cada conexión se dibuja en ambos hemisferios con el mismo peso.</p>
+    </div>
+
+    <div id="previa-camara" hidden>
+      <canvas id="vista-previa" width="240" height="180" aria-label="Vista previa de la cámara con la mano detectada"></canvas>
+      <p id="ayuda-gestos">Mueve la mano para rotar · pinza para acercar o alejar · mano quieta para detener</p>
+    </div>
+    <video id="video" playsinline muted hidden></video>
+    <div id="cargando" role="status"><div class="spinner"></div><p id="texto-carga">Cargando el cerebro 3D…</p></div>
+    <div id="error-webgl" hidden></div>
+  </main>
+
+  <aside id="panel" aria-label="Información de la región o del modelo" aria-live="polite">
+    <div id="panel-contenido"></div>
+  </aside>
+
+  <div id="controles" role="toolbar" aria-label="Controles de la vista">
+    <div class="grupo">
+      <button type="button" id="btn-reset" title="Restablecer la posición inicial (R)">⟲ Restablecer</button>
+      <select id="sel-vista" aria-label="Vistas predefinidas">
+        <option value="" selected>Vistas…</option>
+        <option value="izquierda">Lateral izquierda</option>
+        <option value="derecha">Lateral derecha</option>
+        <option value="superior">Superior</option>
+        <option value="frontal">Frontal</option>
+        <option value="posterior">Posterior</option>
+      </select>
+    </div>
+    <div class="grupo">
+      <button type="button" id="btn-conexiones" class="conmutador activo" aria-pressed="true" title="Mostrar u ocultar las conexiones (C)">Conexiones</button>
+      <button type="button" id="btn-hemi-izq" class="conmutador activo" aria-pressed="true" title="Mostrar u ocultar el hemisferio izquierdo">Hemisferio izq.</button>
+      <button type="button" id="btn-hemi-der" class="conmutador activo" aria-pressed="true" title="Mostrar u ocultar el hemisferio derecho">Hemisferio der.</button>
+      <button type="button" id="btn-contexto" class="conmutador activo" aria-pressed="true" title="Mostrar u ocultar cerebelo y tronco encefálico">Cerebelo y tronco</button>
+      <label class="deslizador">Opacidad <input type="range" id="rng-opacidad" min="0.15" max="1" step="0.01" value="0.62"></label>
+    </div>
+    <div class="grupo">
+      <button type="button" id="btn-camara" class="conmutador" aria-pressed="false" title="Controlar con la mano usando la cámara (opcional)">📷 Cámara y gestos</button>
+      <details id="ajustes-gestos">
+        <summary>Ajustes de gestos</summary>
+        <div class="ajustes">
+          <label>Sensibilidad de rotación <input type="range" id="rng-sens-rot" min="0.3" max="2.5" step="0.05" value="1"></label>
+          <label>Sensibilidad de zoom <input type="range" id="rng-sens-zoom" min="0.3" max="2.5" step="0.05" value="1"></label>
+          <label>Suavizado <input type="range" id="rng-suavizado" min="0.15" max="0.8" step="0.01" value="0.45"></label>
+          <label>Modelo de mano
+            <select id="sel-modelo-mano"><option value="0">Rápido (lite)</option><option value="1">Preciso (full)</option></select></label>
+          <label class="casilla"><input type="checkbox" id="chk-previa" checked> Mostrar vista previa</label>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <footer id="aviso">
+    <strong>Datos simulados</strong> con fines educativos: no son mediciones reales, no representan personas y no sirven para diagnosticar, clasificar ni predecir conductas.
+    La cámara, si se activa, solo controla la interfaz; se procesa en tu navegador y no mide actividad cerebral.
+  </footer>
+</div>
+<script type="module" src="/static/js/main.js"></script>
+</body>
+</html>

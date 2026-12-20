@@ -1,0 +1,7 @@
+# Para ejecutar el análisis por lotes del MCC (mcc_analysis.py): tablas, figuras y Excel
+-r requirements.txt
+pandas
+matplotlib
+scipy
+networkx
+openpyxl

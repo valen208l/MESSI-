@@ -1,0 +1,142 @@
+﻿Sección,Concepto,Referencia/esperado,Calculado,|Diferencia|,Estado
+Actividad,"d(A,B)",1.0,1.0,0.0,OK
+Actividad,"d(A,C)",1.4142135623730951,1.4142135623730951,0.0,OK
+Actividad,"d(B,C)",1.0,1.0,0.0,OK
+Actividad,"d(A,B) por sumatoria",1.0,1.0,0.0,OK
+Actividad,"d(A,C) por sumatoria",1.4142135623730951,1.4142135623730951,0.0,OK
+Actividad,"d(B,C) por sumatoria",1.0,1.0,0.0,OK
+Conectividad,Distancia seis pesos A-B,0.05,0.050000000000000044,4.163336342344337e-17,OK
+Conectividad,Frobenius A-B,0.0707107,0.07071067811865482,2.1881345180219114e-08,OK
+Conectividad,Distancia seis pesos A-C,0.1,0.09999999999999998,2.7755575615628914e-17,OK
+Conectividad,Frobenius A-C,0.1414214,0.14142135623730948,4.376269052697168e-08,OK
+Conectividad,Distancia seis pesos B-C,0.15,0.15000000000000002,2.7755575615628914e-17,OK
+Conectividad,Frobenius B-C,0.212132,0.21213203435596428,3.435596429568477e-08,OK
+Fuerza de nodos,s_P modelo A,1.4,1.4,0.0,OK
+Fuerza de nodos,s_Am modelo A,1.4,1.4,0.0,OK
+Fuerza de nodos,s_H modelo A,1.5,1.5,0.0,OK
+Fuerza de nodos,s_Cg modelo A,1.5,1.5,0.0,OK
+Fuerza de nodos,s_P modelo B,1.35,1.35,0.0,OK
+Fuerza de nodos,s_Am modelo B,1.35,1.35,0.0,OK
+Fuerza de nodos,s_H modelo B,1.5,1.5,0.0,OK
+Fuerza de nodos,s_Cg modelo B,1.5,1.5,0.0,OK
+Fuerza de nodos,s_P modelo C,1.5,1.5,0.0,OK
+Fuerza de nodos,s_Am modelo C,1.5,1.5,0.0,OK
+Fuerza de nodos,s_H modelo C,1.5,1.5,0.0,OK
+Fuerza de nodos,s_Cg modelo C,1.5,1.5,0.0,OK
+Grafos,Aristas modelo A,6.0,6.0,0.0,OK
+Grafos,Grado de cada nodo modelo A,3.0,3.0,0.0,OK
+Grafos,Aristas modelo B,6.0,6.0,0.0,OK
+Grafos,Grado de cada nodo modelo B,3.0,3.0,0.0,OK
+Grafos,Aristas modelo C,6.0,6.0,0.0,OK
+Grafos,Grado de cada nodo modelo C,3.0,3.0,0.0,OK
+Derivadas,f'_P^(A) vs dif. finitas (máx |err|),0.0,5.511084158471569e-10,5.511084158471569e-10,OK
+Máximos,t* de f_P^(A) = tau,4.0,4.0,0.0,OK
+Máximos,f_P^(A)(tau) = amplitud,4.0,4.0,0.0,OK
+Derivadas,f'_P^(A)(tau) = 0,0.0,0.0,0.0,OK
+Derivadas,f'_Am^(A) vs dif. finitas (máx |err|),0.0,7.770490362268845e-10,7.770490362268845e-10,OK
+Máximos,t* de f_Am^(A) = tau,4.0,4.0,0.0,OK
+Máximos,f_Am^(A)(tau) = amplitud,5.0,5.0,0.0,OK
+Derivadas,f'_Am^(A)(tau) = 0,0.0,0.0,0.0,OK
+Derivadas,f'_H^(A) vs dif. finitas (máx |err|),0.0,7.770490362268845e-10,7.770490362268845e-10,OK
+Máximos,t* de f_H^(A) = tau,4.0,4.0,0.0,OK
+Máximos,f_H^(A)(tau) = amplitud,5.0,5.0,0.0,OK
+Derivadas,f'_H^(A)(tau) = 0,0.0,0.0,0.0,OK
+Derivadas,f'_Cg^(A) vs dif. finitas (máx |err|),0.0,5.511084158471569e-10,5.511084158471569e-10,OK
+Máximos,t* de f_Cg^(A) = tau,4.0,4.0,0.0,OK
+Máximos,f_Cg^(A)(tau) = amplitud,4.0,4.0,0.0,OK
+Derivadas,f'_Cg^(A)(tau) = 0,0.0,0.0,0.0,OK
+Derivadas,f'_P^(B) vs dif. finitas (máx |err|),0.0,7.770490362268845e-10,7.770490362268845e-10,OK
+Máximos,t* de f_P^(B) = tau,4.0,4.0,0.0,OK
+Máximos,f_P^(B)(tau) = amplitud,5.0,5.0,0.0,OK
+Derivadas,f'_P^(B)(tau) = 0,0.0,0.0,0.0,OK
+Derivadas,f'_Am^(B) vs dif. finitas (máx |err|),0.0,7.770490362268845e-10,7.770490362268845e-10,OK
+Máximos,t* de f_Am^(B) = tau,4.0,4.0,0.0,OK
+Máximos,f_Am^(B)(tau) = amplitud,5.0,5.0,0.0,OK
+Derivadas,f'_Am^(B)(tau) = 0,0.0,0.0,0.0,OK
+Derivadas,f'_H^(B) vs dif. finitas (máx |err|),0.0,7.770490362268845e-10,7.770490362268845e-10,OK
+Máximos,t* de f_H^(B) = tau,4.0,4.0,0.0,OK
+Máximos,f_H^(B)(tau) = amplitud,5.0,5.0,0.0,OK
+Derivadas,f'_H^(B)(tau) = 0,0.0,0.0,0.0,OK
+Derivadas,f'_Cg^(B) vs dif. finitas (máx |err|),0.0,5.511084158471569e-10,5.511084158471569e-10,OK
+Máximos,t* de f_Cg^(B) = tau,4.0,4.0,0.0,OK
+Máximos,f_Cg^(B)(tau) = amplitud,4.0,4.0,0.0,OK
+Derivadas,f'_Cg^(B)(tau) = 0,0.0,0.0,0.0,OK
+Derivadas,f'_P^(C) vs dif. finitas (máx |err|),0.0,8.959222808080369e-10,8.959222808080369e-10,OK
+Máximos,t* de f_P^(C) = tau,5.0,5.0,0.0,OK
+Máximos,f_P^(C)(tau) = amplitud,5.0,5.0,0.0,OK
+Derivadas,f'_P^(C)(tau) = 0,0.0,0.0,0.0,OK
+Derivadas,f'_Am^(C) vs dif. finitas (máx |err|),0.0,8.959222808080369e-10,8.959222808080369e-10,OK
+Máximos,t* de f_Am^(C) = tau,5.0,5.0,0.0,OK
+Máximos,f_Am^(C)(tau) = amplitud,5.0,5.0,0.0,OK
+Derivadas,f'_Am^(C)(tau) = 0,0.0,0.0,0.0,OK
+Derivadas,f'_H^(C) vs dif. finitas (máx |err|),0.0,8.959222808080369e-10,8.959222808080369e-10,OK
+Máximos,t* de f_H^(C) = tau,5.0,5.0,0.0,OK
+Máximos,f_H^(C)(tau) = amplitud,5.0,5.0,0.0,OK
+Derivadas,f'_H^(C)(tau) = 0,0.0,0.0,0.0,OK
+Derivadas,f'_Cg^(C) vs dif. finitas (máx |err|),0.0,8.959222808080369e-10,8.959222808080369e-10,OK
+Máximos,t* de f_Cg^(C) = tau,5.0,5.0,0.0,OK
+Máximos,f_Cg^(C)(tau) = amplitud,5.0,5.0,0.0,OK
+Derivadas,f'_Cg^(C)(tau) = 0,0.0,0.0,0.0,OK
+Integrales,K_4 (por unidad de amplitud),7.749305,7.7493050717581635,7.175816385540656e-08,OK
+Integrales,K_5 (por unidad de amplitud),8.073218,8.07321752472359,4.7527641022782063e-07,OK
+Integrales,I_P^(A) analítica vs referencia,30.99722,30.997220287032654,2.8703265542162626e-07,OK
+Integrales,I_P^(A) analítica vs quad,30.997220287032654,30.997220287032654,0.0,OK
+Integrales,I_P^(B) analítica vs referencia,38.746525,38.74652535879082,3.5879082105338966e-07,OK
+Integrales,I_P^(B) analítica vs quad,38.74652535879083,38.74652535879082,7.105427357601002e-15,OK
+Integrales,I_P^(C) analítica vs referencia,40.366088,40.36608762361795,3.7638204730683356e-07,OK
+Integrales,I_P^(C) analítica vs quad,40.36608762361796,40.36608762361795,7.105427357601002e-15,OK
+Integrales,I_Am^(A) analítica vs referencia,38.746525,38.74652535879082,3.5879082105338966e-07,OK
+Integrales,I_Am^(A) analítica vs quad,38.74652535879083,38.74652535879082,7.105427357601002e-15,OK
+Integrales,I_Am^(B) analítica vs referencia,38.746525,38.74652535879082,3.5879082105338966e-07,OK
+Integrales,I_Am^(B) analítica vs quad,38.74652535879083,38.74652535879082,7.105427357601002e-15,OK
+Integrales,I_Am^(C) analítica vs referencia,40.366088,40.36608762361795,3.7638204730683356e-07,OK
+Integrales,I_Am^(C) analítica vs quad,40.36608762361796,40.36608762361795,7.105427357601002e-15,OK
+Integrales,I_H^(A) analítica vs referencia,38.746525,38.74652535879082,3.5879082105338966e-07,OK
+Integrales,I_H^(A) analítica vs quad,38.74652535879083,38.74652535879082,7.105427357601002e-15,OK
+Integrales,I_H^(B) analítica vs referencia,38.746525,38.74652535879082,3.5879082105338966e-07,OK
+Integrales,I_H^(B) analítica vs quad,38.74652535879083,38.74652535879082,7.105427357601002e-15,OK
+Integrales,I_H^(C) analítica vs referencia,40.366088,40.36608762361795,3.7638204730683356e-07,OK
+Integrales,I_H^(C) analítica vs quad,40.36608762361796,40.36608762361795,7.105427357601002e-15,OK
+Integrales,I_Cg^(A) analítica vs referencia,30.99722,30.997220287032654,2.8703265542162626e-07,OK
+Integrales,I_Cg^(A) analítica vs quad,30.997220287032654,30.997220287032654,0.0,OK
+Integrales,I_Cg^(B) analítica vs referencia,30.99722,30.997220287032654,2.8703265542162626e-07,OK
+Integrales,I_Cg^(B) analítica vs quad,30.997220287032654,30.997220287032654,0.0,OK
+Integrales,I_Cg^(C) analítica vs referencia,40.366088,40.36608762361795,3.7638204730683356e-07,OK
+Integrales,I_Cg^(C) analítica vs quad,40.36608762361796,40.36608762361795,7.105427357601002e-15,OK
+Integrales,F'(t) = f(t) (máx |err|),0.0,4.964691768805096e-09,4.964691768805096e-09,OK
+Comparación temporal,D(A-B) en t=2,0.824361,0.8243606353500645,3.646499354692523e-07,OK
+Comparación temporal,Norma dif. tasas A-B en t=2,0.20609,0.20609015883751614,1.5883751613987585e-07,OK
+Comparación temporal,Integral de D_A-B,7.749305,7.7493050717581635,7.175816385540656e-08,OK
+Comparación temporal,D(A-C) en t=2,0.834668,0.8346684282537564,4.282537564570532e-07,OK
+Comparación temporal,Norma dif. tasas A-C en t=2,0.390536,0.39053642185897386,4.218589738647083e-07,OK
+Comparación temporal,Integral de D_A-C,15.214197,15.214196875806069,1.2419393158324965e-07,OK
+Comparación temporal,D(B-C) en t=2,0.896924,0.8969244401082973,4.401082972504966e-07,OK
+Comparación temporal,Norma dif. tasas B-C en t=2,0.29009,0.29008994352355394,5.647644607531532e-08,OK
+Comparación temporal,Integral de D_B-C,12.73246,12.73245975064699,2.493530093516938e-07,OK
+Comparación temporal,D_AB(t) = g_A(t) * 1 (máx |err|),0.0,4.440892098500626e-16,4.440892098500626e-16,OK
+Sensibilidad actividad,d_AB = |P_A - 5| (máx |err|),0.0,0.0,0.0,OK
+Sensibilidad actividad,d_AC = sqrt((P_A-5)^2+1) (máx |err|),0.0,0.0,0.0,OK
+Sensibilidad conectividad,"d6(B,C) = |w - 0.5| (máx |err|)",0.0,0.0,0.0,OK
+Sensibilidad conectividad,"D_F(B,C) = sqrt2 |w - 0.5| (máx |err|)",0.0,1.1102230246251565e-16,1.1102230246251565e-16,OK
+Sensibilidad conectividad,s_P = s_Am = w + 1 (máx |err|),0.0,2.220446049250313e-16,2.220446049250313e-16,OK
+Sensibilidad conectividad,s_H = s_Cg = 1.5 (máx |err|),0.0,0.0,0.0,OK
+Sensibilidad temporal,"f_P'(0), tau=3",3.624376,3.624375771278727,2.2872127303230627e-07,OK
+Sensibilidad temporal,"Integral P, tau=3",27.57684,27.57683961255948,3.87440522331417e-07,OK
+Sensibilidad temporal,"Integral P analítica vs quad, tau=3",27.576839612559475,27.57683961255948,3.552713678800501e-15,OK
+Sensibilidad temporal,"t del máximo = tau, tau=3",3.0,3.000000000084654,8.465406153845834e-11,OK
+Sensibilidad temporal,"Amplitud máxima = 4, tau=3",4.0,4.0,0.0,OK
+Sensibilidad temporal,"f_P'(0), tau=4",2.718282,2.718281828459045,1.715409547742297e-07,OK
+Sensibilidad temporal,"Integral P, tau=4",30.99722,30.997220287032654,2.8703265542162626e-07,OK
+Sensibilidad temporal,"Integral P analítica vs quad, tau=4",30.997220287032654,30.997220287032654,0.0,OK
+Sensibilidad temporal,"t del máximo = tau, tau=4",4.0,4.0,0.0,OK
+Sensibilidad temporal,"Amplitud máxima = 4, tau=4",4.0,4.0,0.0,OK
+Sensibilidad temporal,"f_P'(0), tau=5",2.174625,2.174625462767236,4.6276723608684733e-07,OK
+Sensibilidad temporal,"Integral P, tau=5",32.29287,32.29287009889436,9.889436114463024e-08,OK
+Sensibilidad temporal,"Integral P analítica vs quad, tau=5",32.29287009889436,32.29287009889436,0.0,OK
+Sensibilidad temporal,"t del máximo = tau, tau=5",5.0,5.0,0.0,OK
+Sensibilidad temporal,"Amplitud máxima = 4, tau=5",4.0,4.0,0.0,OK
+Sensibilidad temporal,"f_P'(0), tau=6",1.812188,1.8121878856393634,1.1436063651615314e-07,OK
+Sensibilidad temporal,"Integral P, tau=6",32.380068,32.38006826493119,2.6493118809867156e-07,OK
+Sensibilidad temporal,"Integral P analítica vs quad, tau=6",32.3800682649312,32.38006826493119,7.105427357601002e-15,OK
+Sensibilidad temporal,"t del máximo = tau, tau=6",6.0,6.0,0.0,OK
+Sensibilidad temporal,"Amplitud máxima = 4, tau=6",4.0,4.0,0.0,OK

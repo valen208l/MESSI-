@@ -1,0 +1,10 @@
+# Solo para desarrollo y pruebas
+-r requirements-analisis.txt
+pytest
+playwright
+# Para regenerar los recursos anatómicos (tools/build_brain_assets.py)
+nilearn
+nibabel
+scikit-image
+trimesh
+atlasreader
