@@ -1,4 +1,4 @@
-# MESSI — Modelo Exploratorio de Sistemas Simulados e Interactivos
+# MESSI 
 
 Interfaz científica 3D que complementa el **MCC (Modelo de Comparación Cerebral)**: un cerebro humano
 tridimensional, con las cuatro regiones del MCC seleccionables, la red de conectividad simulada y los
