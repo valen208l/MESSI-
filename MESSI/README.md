@@ -121,3 +121,7 @@ lento). Pruébalo con tu cámara y ajusta la sensibilidad si hace falta.
 - *La cámara no se activa*: debe abrirse como `http://127.0.0.1:5000` o `http://localhost:5000`; permite el permiso de cámara y cierra otras apps que la usen.
 - *Los gestos van lentos*: en «Ajustes de gestos» elige «Rápido (lite)» y cierra otras pestañas.
 - *Regenerar el cerebro 3D*: `python tools/build_brain_assets.py` (requiere `requirements-dev.txt`).
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+**Algo importante para el MCC**: Para ello fuerón las verificaciones. Asi que si ejecutas el archivo que esta en MESSI, que es mcc_analysis por aparte, puedes ver las verificaciones y la estructura que se tuvo para las figuras tambien, el cual fue como el motorcito para complementar a MESSI. 
