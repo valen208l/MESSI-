@@ -1,8 +1,8 @@
 
 """
 MESSI (la cabraaa)
-Servidor Flask de la interfaz 3D. Los cálculos matemáticos viven en mcc_core.py 
-Para que pueda ejecutar:   python app.py      y abrir   http://127.0.0.1:5000
+Este es el servidor Flask de la interfaz 3D. Los cálculos matemáticos viven en mcc_core. junto con mcc_analysis
+Para que pueda ejecutar:   inicia ejecutando app.py y abrir   http://127.0.0.1:5000 --> ese enlace lo abres
 """
 import mimetypes
 import os
