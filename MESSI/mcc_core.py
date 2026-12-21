@@ -1,15 +1,12 @@
-# -*- coding: utf-8 -*-
+
 """
-mcc_core.py - aca esta la matematica
+mcc_core. - aca esta la matematica
 Parámetros simulados y funciones de cálculo del MCC. Es la ÚNICA fuente de los
 cálculos: lo usan tanto el análisis por lotes (mcc_analysis.py) como la aplicación
 web MESSI (app.py). No genera archivos ni figuras al importarse.
 """
 import numpy as np
-
-# =============================================================================
 # 1. PARÁMETROS (todo valor simulado se define aquí y solo aquí)
-# =============================================================================
 REGIONES = ["P", "Am", "H", "Cg"]            # orden fijo de los componentes
 MODELOS = ["A", "B", "C"]
 IDX = {r: i for i, r in enumerate(REGIONES)}
@@ -42,9 +39,7 @@ TAU_A_VALORES = [3.0, 4.0, 5.0, 6.0]         # parámetro temporal del modelo A
 H_DIF = 1e-6                                 # paso de diferencias finitas
 TOL = 1e-6                                   # tolerancia de verificación
 
-# =============================================================================
 # 2. FUNCIONES REUTILIZABLES
-# =============================================================================
 def matriz_adyacencia(p_am, base=PESO_BASE):
     """Matriz simétrica 4x4, diagonal nula, pesos en [0, 1]."""
     W = np.full((4, 4), base)
@@ -154,12 +149,7 @@ def integral_funcion(fun, a=T_MIN, b=T_MAX):
                   epsabs=1e-12, epsrel=1e-12, limit=200)
     return val
 
-
-
-
-# =============================================================================
 # 3. CARGA ÚTIL PARA MESSI (todo se calcula aquí; la interfaz solo muestra)
-# =============================================================================
 REGION_INFO = {
     "P": {"nombre": "Corteza prefrontal ventromedial", "nombre_corto": "vmPFC",
           "funcion": "Participa en procesos como la toma de decisiones y el control de impulsos."},
