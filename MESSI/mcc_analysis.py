@@ -310,7 +310,7 @@ with pd.ExcelWriter(os.path.join(BASE, "resultados_MCC.xlsx"), engine="openpyxl"
              "Resumen": tab_resumen, "Maximos": tab_max, "Verificaciones": tab_verif}
     for hoja, df in hojas.items():
         df.to_excel(xw, sheet_name=hoja, index=False)
-    for ws in xw.book.worksheets:  # ancho de columnas legible
+    for ws in xw.book.worksheets:  # ancho de columnas que este legible
         for col in ws.columns:
             largo = max(len(str(c.value)) if c.value is not None else 0 for c in col)
             ws.column_dimensions[col[0].column_letter].width = min(max(12, largo + 2), 48)
